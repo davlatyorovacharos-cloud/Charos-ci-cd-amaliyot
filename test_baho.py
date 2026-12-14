@@ -25,3 +25,7 @@ def test_chegaraviy_qiymatlar():
     assert baho_hisobla(70)[0] == 3
     assert baho_hisobla(56)[0] == 3
     assert baho_hisobla(55)[0] == 2
+
+
+def test_yuz_ball():
+    assert baho_hisobla(100) == (5, "A'lo")
